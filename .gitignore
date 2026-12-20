@@ -1,0 +1,17 @@
+# environnements Python
+venv/
+venv-build/
+__pycache__/
+*.pyc
+
+# fichiers fabriqués par build_dmg.sh
+build/
+dist/
+*.dmg
+*.icns
+Dictee.iconset/
+*.spec
+
+# divers
+.DS_Store
+*.log

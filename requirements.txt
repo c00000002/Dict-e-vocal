@@ -1,0 +1,5 @@
+faster-whisper
+sounddevice
+numpy
+pyobjc-framework-Quartz
+PySide6-Essentials>=6.5,<6.10
